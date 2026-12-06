@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Lentera — Game Point and Click</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="Warung Lentera, game point and click">
+  <canvas id="scene" width="1280" height="720" aria-label="Warung kopi di tepi jalan pada malam hari, diterangi lentera"></canvas>
+
+  <div id="hotspots">
+    <button id="hot-lentera" class="hotspot main" type="button" data-target="lentera" aria-label="Lentera kertas">
+      <span class="ring"></span><span class="tag">Lentera</span>
+    </button>
+    <button id="hot-teko" class="hotspot main" type="button" data-target="teko" aria-label="Teko kopi">
+      <span class="ring"></span><span class="tag">Teko Kopi</span>
+    </button>
+    <button id="hot-radio" class="hotspot main" type="button" data-target="radio" aria-label="Radio tua">
+      <span class="ring"></span><span class="tag">Radio Tua</span>
+    </button>
+    <button id="hot-darno" class="hotspot soft" type="button" data-target="darno" aria-label="Pak Darno, pemilik warung">
+      <span class="ring"></span><span class="tag">Pak Darno</span>
+    </button>
+    <button id="hot-laci" class="hotspot soft" type="button" data-target="laci" aria-label="Laci di bawah meja">
+      <span class="ring"></span><span class="tag">Laci</span>
+    </button>
+  </div>
+
+  <p id="tooltip" hidden></p>
+
+  <section id="dialogue" aria-live="polite">
+    <p id="speaker">Pak Darno</p>
+    <p id="line">Malam, Nak. Warung baru buka, kopinya masih panas. Duduk dulu, jangan buru-buru.</p>
+  </section>
+
+  <section id="inventory" aria-label="Tas bawaan">
+    <p id="inventory-label">Tas</p>
+    <button id="slot-koin" class="slot" type="button" data-item="koin">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" class="coin-face"/><circle cx="24" cy="24" r="13" class="coin-rim"/><text x="24" y="30" class="coin-text">Rp</text></svg>
+      <span>Koin</span>
+    </button>
+    <button id="slot-korek" class="slot" type="button" data-item="korek">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="18" width="14" height="22" rx="3" class="lighter-body"/><rect x="20" y="12" width="8" height="7" rx="2" class="lighter-top"/><path d="M24 4 C28 9 29 12 24 16 C19 12 20 9 24 4 Z" class="lighter-flame"/></svg>
+      <span>Korek</span>
+    </button>
+    <button id="slot-kopi" class="slot" type="button" data-item="kopi" hidden>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 18 h20 v12 a8 8 0 0 1 -8 8 h-4 a8 8 0 0 1 -8 -8 Z" class="cup-body"/><path d="M32 20 h4 a4 4 0 0 1 0 8 h-4" class="cup-handle"/><path d="M18 12 c0 -3 3 -3 3 -6 M26 12 c0 -3 3 -3 3 -6" class="cup-steam"/></svg>
+      <span>Kopi Panas</span>
+    </button>
+    <button id="slot-kunci" class="slot" type="button" data-item="kunci" hidden>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="24" r="9" class="key-ring"/><rect x="24" y="21" width="16" height="6" rx="2" class="key-shaft"/><rect x="34" y="27" width="3" height="6" class="key-tooth"/><rect x="39" y="27" width="3" height="5" class="key-tooth"/></svg>
+      <span>Kunci Laci</span>
+    </button>
+    <p id="hint">Klik barang untuk memilih, lalu klik tempat di warung untuk memakainya.</p>
+  </section>
+
+  <div id="ending" hidden>
+    <article id="letter">
+      <h2>Sepucuk Surat</h2>
+      <p id="letter-text">“Darno, kalau surat ini akhirnya dibaca seseorang, berarti warung kita masih menyala. Jaga lenteranya tetap hidup, dan jangan pernah menolak orang yang datang haus di tengah malam. — Ibumu.”</p>
+      <p id="ending-line">Pak Darno tersenyum, matanya berkaca-kaca. Lentera warung menyala paling terang malam ini.</p>
+      <p id="tamat">— TAMAT —</p>
+      <p id="ending-thanks">Terima kasih sudah mampir di Warung Lentera.</p>
+      <button id="restart" type="button">Main lagi</button>
+    </article>
+  </div>
+
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

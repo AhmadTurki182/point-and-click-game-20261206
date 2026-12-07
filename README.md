@@ -1,8 +1,8 @@
 # Warung Lentera — Best Point and Click Game
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node](https://img.shields.io/badge/Node-22.x-green.svg)](https://nodejs.org/)
-[![make.fun](https://img.shields.io/badge/make.fun-Best%20Point%20and%20Click%20Game-blue.svg)](https://make.fun/c/best-point-and-click-game-20261206-2000)
+[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/AhmadTurki182/point-and-click-game-20261206/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/AhmadTurki182/point-and-click-game-20261206/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
 
 A complete, original point and click game that runs offline in a desktop
 browser from static files. Built for the make.fun bounty
